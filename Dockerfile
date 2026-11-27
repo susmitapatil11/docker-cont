@@ -2,8 +2,8 @@ FROM eclipse-temurin:21-jdk
 
 WORKDIR /app
 
-COPY hello.java .
+COPY HelloWorld.java .
 
-RUN javac hello.java
+RUN javac HelloWorld.java
 
-CMD ["java", "hello"]
+CMD ["java", "HelloWorld"]
